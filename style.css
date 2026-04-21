@@ -982,3 +982,24 @@ canvas {
     width: 100%;
   }
 }
+.login-logo-wrap {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 18px;
+}
+
+.login-logo {
+  width: 280px;
+  max-width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
+
+.login-subtitle {
+  color: #777;
+  margin-bottom: 22px;
+  text-align: center;
+  font-size: 16px;
+}
